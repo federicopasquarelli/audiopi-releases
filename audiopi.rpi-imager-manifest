@@ -1,0 +1,78 @@
+{
+  "imager": {
+    "default_os": "AudioPi",
+    "devices": [
+      {
+        "name": "Raspberry Pi 5",
+        "tags": [
+          "pi5-64bit",
+          "pi5-32bit"
+        ],
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_5.png",
+        "description": "Raspberry Pi 5, 500 / 500+, and Compute Module 5",
+        "matching_type": "exclusive",
+        "capabilities": []
+      },
+      {
+        "name": "Raspberry Pi 4",
+        "tags": [
+          "pi4-64bit",
+          "pi4-32bit"
+        ],
+        "default": false,
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
+        "description": "Raspberry Pi 4 Model B, 400, and Compute Module 4 / 4S",
+        "matching_type": "inclusive",
+        "capabilities": []
+      },
+      {
+        "name": "Raspberry Pi 3",
+        "tags": [
+          "pi3-64bit",
+          "pi3-32bit"
+        ],
+        "default": false,
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_3.png",
+        "description": "Raspberry Pi 3 Model A+ / B / B+ and Compute Module 3 / 3+",
+        "matching_type": "inclusive",
+        "capabilities": []
+      },
+      {
+        "name": "Raspberry Pi Zero 2 W",
+        "tags": [
+          "pi3-64bit",
+          "pi3-32bit"
+        ],
+        "default": false,
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_Zero_2_W.png",
+        "description": "Raspberry Pi Zero 2 W",
+        "matching_type": "inclusive",
+        "capabilities": []
+      }
+    ]
+  },
+  "os_list": [
+    {
+      "name": "AudioPi",
+      "description": "AudioPi v0.1.0-beta.2 on Raspberry Pi OS Lite (64-bit, 2026-12-15). Set the host name, user, Wi-Fi and time zone here; then open http://<host name>.local.",
+      "icon": "https://raw.githubusercontent.com/federicopasquarelli/audiopi-releases/files-v0.1.0-beta.2/audiopi-icon.png",
+      "website": "https://github.com/federicopasquarelli/audiopi-releases",
+      "url": "https://github.com/federicopasquarelli/audiopi-releases/releases/download/v0.1.0-beta.2/audiopi-arm64.img.xz",
+      "extract_size": 4194304000,
+      "extract_sha256": "438c45c345007833c39f2db0a60013e3df8e07704b09128ac8fe3601dd0ff0da",
+      "image_download_size": 692141536,
+      "image_download_sha256": "9daaced2388a6ef41ef38f1ed83f088ee8f82bddf912168a9bc62b2d2feae56c",
+      "release_date": "2026-12-15",
+      "init_format": "cloudinit-rpi",
+      "devices": [
+        "pi5-64bit",
+        "pi4-64bit",
+        "pi3-64bit"
+      ],
+      "capabilities": [
+        "rpi_connect",
+        "user_required"
+      ]
+    }
+  ]
+}
